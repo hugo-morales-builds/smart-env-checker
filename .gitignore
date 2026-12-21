@@ -1,0 +1,12 @@
+# hugo-morales-builds local ignores (347a52)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.ruff_cache/
+.mypy_cache/
+*.log
