@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smart-env-checker"
+version = "0.5.6"
+description = "Lightweight Python CLI utility (347a52) for env checker with clean stdout formatting."
+authors = [{ name = "hugo-morales-builds" }]
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+env-checker = "env_checker.cli:main"
